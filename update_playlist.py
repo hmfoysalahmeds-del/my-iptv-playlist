@@ -1,16 +1,10 @@
 import urllib.request
 
-# Replace with your own free-to-air / public stream URLs
 SOURCES = [
     {
-        "name": "Sample News HD",
-        "group": "News",
-        "url": "https://example.com/live/news/playlist.m3u8",
-    },
-    {
-        "name": "Sample Sports",
+        "name": "T-Sports HD",
         "group": "Sports",
-        "url": "https://example.com/live/sports/index.m3u8",
+        "url": "https://s1.itcnbd.live/T-Sports-HD/tracks-v1a1/mono.m3u8?remote=no_check_ip&token=303e0f5197e51c350554d2ec8370373221dc8813-1e370cbb03be507d-1798743234-1798728834",
     },
 ]
 
